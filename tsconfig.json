@@ -1,6 +1,7 @@
 {
 	"extends": "@kitschpatrol/typescript-config",
 	"compilerOptions": {
+		// Keep type checks within the ES2022 browser build target; the shared base uses ES2025.
 		"target": "ES2022",
 		"lib": ["ES2022", "DOM"],
 		"types": ["node", "vite/client"]
