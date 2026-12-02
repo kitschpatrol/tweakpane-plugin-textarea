@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [2.0.1-fork.3] - 2026-12-02
+
+### Documentation
+
+- Remove the README’s incorrect reference to a `live` option for textarea bindings ([#1](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/1)).
+- Update the contribution guide to explain how `ksc`, `mdat`, and `chagent` are used and simplify the wording on unsolicited pull requests ([#1](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/1)).
+
+### Maintenance
+
+- Update pnpm to 12.25.1 and chagent to 0.8, and refresh Sass, Vite, and Vitest. Adopt Stylelint 18 and its matching SCSS config with `@kitschpatrol/shared-config` 8.15, and remove redundant local ESLint, CSpell, and Knip overrides ([#1](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/1)).
+- Update the GitHub Action that opens dependency-update pull requests to v1.3.1 and add `.claude/skills` to pnpm’s skill directories.
+
 ## [2.0.1-fork.2] - 2026-11-11
 
 ### Added
@@ -236,3 +250,4 @@ No notable changes.
 [2.0.1-beta.2]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-beta.1...2.0.1-beta.2
 [2.0.1-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-beta.2...2.0.1-fork.1
 [2.0.1-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-fork.1...2.0.1-fork.2
+[2.0.1-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-fork.2...2.0.1-fork.3
