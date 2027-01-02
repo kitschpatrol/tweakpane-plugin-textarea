@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [2.0.1-fork.4] - 2027-01-02
+
+### Maintenance
+
+- Update pnpm to 12.31.0, chagent to 0.11.1, and `@kitschpatrol/shared-config` to 8.16, and refresh Sass, Vite, `tsdown`, and `@tsdown/css` ([#2](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/2)).
+- Migrate the ESLint 10 exception for `eslint-plugin-jsx-a11y` to pnpm’s `:peer` override syntax. Exempt `@kitschpatrol/chagent@0.11.1`, `lognow@0.9.2`, and `remark-mdat@3.1.6` from pnpm’s minimum release age ([#2](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/2)).
+- Remove the redundant `ts/no-restricted-types` override and preserve the explicit `css: string` annotation during ESLint autofixes so the bundled declarations don’t reference an unpublished file ([#2](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/2)).
+- Update the GitHub Actions for Node.js setup, fork maintenance, repository metadata, dependency updates, and releases. Use `git merge-base --is-ancestor` to verify that release tags point to commits on the default branch ([#2](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/2)).
+- Update the copyright notice for the fork’s modifications through 2027 ([#2](https://github.com/kitschpatrol/tweakpane-plugin-textarea/pull/2)).
+
 ## [2.0.1-fork.3] - 2026-12-02
 
 ### Documentation
@@ -251,3 +261,4 @@ No notable changes.
 [2.0.1-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-beta.2...2.0.1-fork.1
 [2.0.1-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-fork.1...2.0.1-fork.2
 [2.0.1-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-fork.2...2.0.1-fork.3
+[2.0.1-fork.4]: https://github.com/kitschpatrol/tweakpane-plugin-textarea/compare/2.0.1-fork.3...2.0.1-fork.4
